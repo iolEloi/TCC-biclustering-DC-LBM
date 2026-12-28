@@ -66,3 +66,9 @@ subg_10_am = graph_from_biadjacency_matrix(sub_B10_am,
 #
 
 #### Análise descritiva
+### Rede completa
+## Análise dos graus
+# Número de usuários e livros sem avaliação:
+length(unique(df_livros$ISBN)) - length(unique(df_exp$ISBN)) #usuários
+length(unique(df_livros$User.ID)) - length(unique(df_exp$User.ID)) #livros
+
